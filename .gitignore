@@ -1,0 +1,10 @@
+
+
+
+
+
+*.d
+*.hcl
+*.tfstate
+*.tfstate.backup
+
